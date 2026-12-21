@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capivarium — Privacy Policy and Terms / Política de Privacidade e Termos</title>
+    <meta name="description" content="Privacy Policy and Terms of Use for Capivarium by SV Fun Games. Política de Privacidade e Termos de Uso do Capivarium.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #0b1424;
+            --card: #13213a;
+            --card-alt: #1b2d4d;
+            --accent: #59b8ff;
+            --accent-light: #a9dcff;
+            --honey: #ffd166;
+            --comb: #ff8cc6;
+            --green: #34d399;
+            --text: #f2ead9;
+            --text-dim: #a89b86;
+            --border: #27406a;
+            --radius: 16px;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* Animated gradient background */
+        .bg-glow {
+            position: fixed;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(ellipse at 30% 20%, rgba(89,184,255,0.10) 0%, transparent 50%),
+                        radial-gradient(ellipse at 70% 80%, rgba(255,140,198,0.07) 0%, transparent 50%),
+                        radial-gradient(ellipse at 50% 50%, rgba(52,211,153,0.04) 0%, transparent 50%);
+            animation: drift 20s ease-in-out infinite alternate;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(-3%, 3%) rotate(3deg); }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 20px 60px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 48px 0 28px;
+        }
+
+        .app-icon {
+            width: 96px;
+            height: 96px;
+            border-radius: 22px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #7ec8ff, #ff8cc6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            box-shadow: 0 8px 32px rgba(89,184,255,0.3);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--honey), var(--comb));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        header p.subtitle {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            margin-top: 8px;
+        }
+
+        /* Language toggle */
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 24px 0 32px;
+        }
+
+        .lang-btn {
+            padding: 9px 20px;
+            border: 2px solid var(--border);
+            border-radius: 50px;
+            background: var(--card);
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .lang-btn:hover {
+            border-color: var(--accent);
+            color: var(--text);
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--accent), var(--honey));
+            border-color: transparent;
+            color: #1a1206;
+            box-shadow: 0 4px 16px rgba(89,184,255,0.35);
+        }
+
+        /* Sections */
+        .content { display: none; }
+        .content.active { display: block; }
+
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 28px 24px;
+            margin-bottom: 20px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+        }
+
+        .section h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .icon {
+            font-size: 1.3rem;
+        }
+
+        .section p, .section li {
+            color: var(--text);
+            font-size: 0.93rem;
+            line-height: 1.75;
+        }
+
+        .section h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin: 14px 0 6px;
+        }
+
+        .section ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .section code {
+            background: var(--card-alt);
+            border-radius: 6px;
+            padding: 1px 6px;
+            font-size: 0.85rem;
+        }
+
+        .highlight-box {
+            background: var(--card-alt);
+            border-left: 4px solid var(--accent);
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin: 14px 0;
+        }
+
+        .highlight-box.green {
+            border-left-color: var(--green);
+        }
+
+        .highlight-box p {
+            margin: 0;
+        }
+
+        .highlight-box strong {
+            color: var(--accent-light);
+        }
+
+        .highlight-box.green strong {
+            color: var(--green);
+        }
+
+        a {
+            color: var(--accent-light);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: var(--honey);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 32px 0 16px;
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 12px;
+        }
+
+        footer a {
+            color: var(--accent-light);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container { padding: 16px 14px 40px; }
+            .section { padding: 20px 18px 18px; }
+            header h1 { font-size: 1.45rem; }
+            header { padding: 32px 0 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-glow"></div>
+    <div class="container">
+
+        <header>
+            <div class="app-icon">♨️</div>
+            <h1>Capivarium</h1>
+            <p class="subtitle">Privacy Policy and Terms of Use / Política de Privacidade e Termos de Uso</p>
+        </header>
+
+        <div class="lang-toggle">
+            <button class="lang-btn active" onclick="switchLang('en')">🇺🇸 English</button>
+            <button class="lang-btn" onclick="switchLang('pt')">🇧🇷 Português</button>
+        </div>
+
+        <!-- ================= ENGLISH ================= -->
+        <div id="lang-en" class="content active">
+            <div class="section">
+                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Effective: December 19, 2026</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📝</span> In Short</h2>
+<ul>
+<li>The game has no sign-up, login or account. We never ask for your name, email or phone number.</li>
+<li>We run no servers of our own: your progress stays on your device.</li>
+<li>The game shows ads from <strong>Google AdMob</strong>, measures how it is played with <strong>Google Analytics for Firebase</strong> and runs the optional live duels with <strong>Epic Online Services</strong>. Each one is explained below.</li>
+<li>You control ad personalization and statistics (where the law requires it), reminders and your nickname, in the game and in your Android settings.</li>
+</ul>
+            </div>
+            <div class="section">
+                <h2><span class="icon">👋</span> 1. Who We Are</h2>
+<p><strong>Capivarium</strong> (package <code>com.svfungames.capivarium</code>) is developed and published by <strong>SV Fun Games</strong> (“we”). We are responsible for the game and for decisions about the data it processes, under Brazil’s General Data Protection Law (Law No. 13,709/2018, “LGPD”) and, for users in Europe, the General Data Protection Regulation (“GDPR”).</p>
+<p style="margin-top:10px;">This policy covers the Android app. Contact: <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📱</span> 2. Data That Stays on Your Device</h2>
+<p>To work, the game stores in the app’s private storage on your device:</p>
+<ul>
+<li>your progress: levels and best times, coins and hints, outfits, spa decorations, daily tasks, daily challenge results and your duel score;</li>
+<li>your preferences: music, sounds, language and reminders;</li>
+<li>the nickname you choose, if you choose one.</li>
+</ul>
+<p>This data is not sent to us. It is deleted when you uninstall the game or clear the app’s data in Android settings. The game does not take part in Android’s automatic backup.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📺</span> 3. Advertising (Google AdMob)</h2>
+<p>Capivarium is free and supported by ads: full-screen ads between some levels and rewarded videos that you choose to watch (for example, to double a prize). There are no banners. Ads are provided by <strong>Google AdMob</strong> (Google LLC and, in the European Economic Area and the UK, Google Ireland Limited).</p>
+<p style="margin-top:10px;">Google’s ads SDK, which runs inside the game, may automatically collect:</p>
+<ul>
+<li>your device’s advertising ID and app set ID;</li>
+<li>your IP address, from which an approximate location may be estimated (city or region, never your exact location);</li>
+<li>device and system information, such as model, Android version, language and connection type;</li>
+<li>interactions with ads, such as impressions, taps and videos watched;</li>
+<li>diagnostic and performance data about the SDK itself.</li>
+</ul>
+<p>This data is used to serve and measure ads, limit how often the same ad repeats, prevent fraud and, only with your consent where the law requires it, show personalized ads. Google processes it under its own policies: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📊</span> 4. Game Statistics (Google Analytics for Firebase)</h2>
+<p>We use <strong>Google Analytics for Firebase</strong> to understand how the game is played (for example, which levels are too hard) and to measure our own ad campaigns. It collects:</p>
+<ul>
+<li>an app instance identifier, created by Firebase for this installation;</li>
+<li>device information, such as model, Android version, language and the country or region estimated from your IP address;</li>
+<li>the game events we send: levels started and finished, time taken, hints used, daily challenges and tasks, duels played, items bought with in-game coins and results shared;</li>
+<li>your advertising ID, when allowed.</li>
+</ul>
+<p>We never send your nickname, your messages or challenge codes. In the European Economic Area, the UK, Switzerland and other places where the law requires it, statistics follow the answer you give in the consent form, and nothing is collected before that answer. Statistics are kept for up to 14 months. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">⚔️</span> 5. Live Duels (Epic Online Services)</h2>
+<p>Live duels are optional. When you tap <em>Find a rival</em> or <em>Challenge a friend</em>, the game signs in anonymously to <strong>Epic Online Services</strong>, provided by Epic Games, Inc. You do not need an Epic account: the service creates a random player identifier linked to this installation.</p>
+<p style="margin-top:10px;">To find a rival and run the duel, the following passes through Epic’s servers and reaches your rival: your nickname (or the word “Rival”), your capybara’s outfit, the board, how many capybaras you have placed during the duel, your finishing time and the hints you used. Epic processes your IP address to connect the two devices. On some networks the devices connect directly, and then the other device can see your IP address, as in any online game. Duel results are kept only on the two devices.</p>
+<p style="margin-top:10px;">Epic processes this data to provide the service, under <a href="https://www.epicgames.com/site/privacypolicy" target="_blank" rel="noopener">Epic Games’ Privacy Policy</a>. Duels against the <strong>Robot Capybara</strong> are played on your device and send nothing.</p>
+<p style="margin-top:10px;"><strong>Invite links.</strong> A link you send to a friend opens our page at <code>sv-fun-games.github.io</code>, which only reads the room code to open the game. The page is hosted by GitHub, which may keep technical logs, such as IP addresses, under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔔</span> 6. Reminders</h2>
+<p>The game can show reminders, such as when the spa jar is full, when a new daily gift arrives or after a few days away. They are scheduled by your own device: no server is involved and nothing is sent. There is at most one a day, never at night. You can turn them off in <em>Settings → Notifications</em> or in your Android settings. On Android 13 and later, Android asks for your permission first.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">✅</span> 7. Consent and Your Choices</h2>
+<ul>
+<li><strong>In the game:</strong> where the law requires it, the game asks for your consent the first time you open it, through Google’s consent tool. Your answer applies to ads and to statistics. In those regions you can review it at any time in <em>Settings → Ad privacy</em>.</li>
+<li><strong>Reminders and nickname:</strong> turn reminders on or off and change your nickname in <em>Settings</em>.</li>
+<li><strong>On Android:</strong> you can reset or delete your advertising ID and turn off ad personalization in your device settings (usually <em>Settings → Google → Ads</em> or <em>Settings → Privacy → Ads</em>).</li>
+<li><strong>With Google:</strong> you can also manage personalization in <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">My Ad Center</a>.</li>
+</ul>
+<div class="highlight-box"><p>Without consent to personalization, Google may still show non-personalized ads, which use limited data for delivery, measurement and fraud prevention.</p></div>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔐</span> 8. Android Permissions</h2>
+<ul>
+<li><strong>Internet and network state:</strong> for ads, statistics and live duels. The levels work offline.</li>
+<li><strong>Vibration:</strong> for touch feedback during play.</li>
+<li><strong>Notifications:</strong> for the reminders in section 6.</li>
+<li><strong>Advertising ID:</strong> used by AdMob and Analytics, as described above.</li>
+</ul>
+<p>Google’s libraries also declare technical permissions, such as scheduling tasks, keeping the device awake while a task finishes and reading basic phone state like the network type. None of them gives access to personal data.</p>
+<div class="highlight-box green"><p><strong>✅ The game does NOT access</strong> your contacts, photos, files, camera, microphone or precise location.</p></div>
+            </div>
+            <div class="section">
+                <h2><span class="icon">⚖️</span> 9. Legal Bases</h2>
+<p>We process data based on your <strong>consent</strong>, for personalized ads and, where the law requires it, statistics; on <strong>legitimate interest</strong>, for non-personalized ads, statistics outside those regions, fraud prevention and security; and to <strong>provide the service you ask for</strong>, such as a live duel. This applies under the LGPD and, for users in Europe, under the GDPR.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🤝</span> 10. Sharing</h2>
+<p>Data is shared only with: Google, as our ad and statistics provider; Epic Games, for live duels; your rival, who sees your nickname and progress during a duel; and the people you choose to send a challenge or result to. We do not sell personal data. We would only disclose information if required by law or by an order of a competent authority.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🌎</span> 11. International Transfers</h2>
+<p>Google and Epic may process data outside your country, for example in the United States, with the safeguards described in their policies and permitted by the LGPD and the GDPR.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🗓️</span> 12. How Long We Keep Data</h2>
+<p>Game data stays on your device until you uninstall the game or clear the app’s data. Statistics are kept for up to 14 months. Data processed by Google and Epic follows the retention periods in their policies; a duel room is closed when the duel ends.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔒</span> 13. Security</h2>
+<p>Game data lives in the app’s private storage, protected by Android’s app sandbox. Communication with Google and Epic is encrypted.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">👶</span> 14. Children</h2>
+<p>Capivarium is not directed to children under 13. We do not knowingly collect personal data from children. If you are a parent or guardian and believe a child has used the game, write to <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> and we will help you delete the data held by Google and Epic.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📜</span> 15. Your Rights</h2>
+<p>Under the LGPD you have the right to confirm that processing takes place, to access, correct, anonymize, block or delete unnecessary data, to portability, to information about sharing, to withdraw consent and to complain to Brazil’s data protection authority (ANPD). Users in Europe have equivalent rights under the GDPR, including the right to complain to their local data protection authority.</p>
+<p style="margin-top:10px;">Because there are no accounts, you can delete game data directly on your device. For anything else, including data held by Google or Epic, write to <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> and we will help.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📄</span> 16. Terms of Use</h2>
+<ul>
+<li>We grant you a personal, non-commercial license to play Capivarium. The game, its art and its music belong to SV Fun Games.</li>
+<li>Coins, hints, outfits and decorations exist only inside the game. They have no money value and cannot be exchanged or transferred.</li>
+<li>Choose a respectful nickname: no offensive words and no pretending to be someone else. Do not cheat or attack the duel service or other players.</li>
+<li>Live duels depend on third-party services and may be unavailable at times. Google and Epic provide services to the game but are not responsible for it.</li>
+<li>The game is provided “as is”. These terms are governed by the laws of Brazil.</li>
+</ul>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔄</span> 17. Changes to This Policy</h2>
+<p>If this policy changes, the new version will be published at this address with an updated effective date. Important changes will also be announced on the game’s Google Play page.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">✉️</span> 18. Contact</h2>
+<p>Questions or concerns? Reach us at:</p>
+<p style="margin-top:8px;"><strong><a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></strong></p>
+<p style="margin-top:4px; color:var(--text-dim);">App: Capivarium (com.svfungames.capivarium)</p>
+            </div>
+        </div>
+
+        <!-- ================= PORTUGUES ================= -->
+        <div id="lang-pt" class="content">
+            <div class="section">
+                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Vigência: 19 de dezembro de 2026</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📝</span> Resumo</h2>
+<ul>
+<li>O jogo não tem cadastro, login nem conta. Nunca pedimos seu nome, e-mail ou telefone.</li>
+<li>Não temos servidores próprios: seu progresso fica no seu aparelho.</li>
+<li>O jogo mostra anúncios do <strong>Google AdMob</strong>, mede como é jogado com o <strong>Google Analytics para Firebase</strong> e faz os duelos ao vivo, que são opcionais, com o <strong>Epic Online Services</strong>. Cada um é explicado abaixo.</li>
+<li>Você controla a personalização dos anúncios e as estatísticas (onde a lei exige), os lembretes e o seu apelido, no jogo e nos ajustes do Android.</li>
+</ul>
+            </div>
+            <div class="section">
+                <h2><span class="icon">👋</span> 1. Quem Somos</h2>
+<p>O <strong>Capivarium</strong> (pacote <code>com.svfungames.capivarium</code>) é desenvolvido e publicado pela <strong>SV Fun Games</strong> (“nós”). Somos responsáveis pelo jogo e pelas decisões sobre os dados que ele trata, segundo a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, “LGPD”) e, para usuários na Europa, o Regulamento Geral sobre a Proteção de Dados (“GDPR”).</p>
+<p style="margin-top:10px;">Esta política vale para o aplicativo Android. Contato: <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📱</span> 2. Dados Que Ficam no Seu Aparelho</h2>
+<p>Para funcionar, o jogo guarda no armazenamento privado do app, no seu aparelho:</p>
+<ul>
+<li>seu progresso: fases e melhores tempos, moedas e dicas, roupas, decorações do spa, tarefas do dia, resultados do desafio do dia e seu placar de duelos;</li>
+<li>suas preferências: música, efeitos, idioma e lembretes;</li>
+<li>o apelido que você escolher, se escolher um.</li>
+</ul>
+<p>Esses dados não são enviados para nós. Eles são apagados quando você desinstala o jogo ou limpa os dados do app nos ajustes do Android. O jogo não participa do backup automático do Android.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📺</span> 3. Anúncios (Google AdMob)</h2>
+<p>O Capivarium é gratuito e mantido por anúncios: anúncios de tela cheia entre algumas fases e vídeos premiados que você escolhe assistir (por exemplo, para dobrar um prêmio). Não há banners. Os anúncios são fornecidos pelo <strong>Google AdMob</strong> (Google LLC e, no Espaço Econômico Europeu e no Reino Unido, Google Ireland Limited).</p>
+<p style="margin-top:10px;">O SDK de anúncios do Google, que roda dentro do jogo, pode coletar automaticamente:</p>
+<ul>
+<li>o ID de publicidade e o ID do conjunto de apps do seu aparelho;</li>
+<li>seu endereço IP, do qual pode ser estimada uma localização aproximada (cidade ou região, nunca sua localização exata);</li>
+<li>informações do aparelho e do sistema, como modelo, versão do Android, idioma e tipo de conexão;</li>
+<li>interações com os anúncios, como exibições, toques e vídeos assistidos;</li>
+<li>dados de diagnóstico e desempenho do próprio SDK.</li>
+</ul>
+<p>Esses dados servem para exibir e medir anúncios, limitar a repetição do mesmo anúncio, prevenir fraudes e, só com o seu consentimento onde a lei exige, mostrar anúncios personalizados. O Google os trata segundo as próprias políticas: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Como o Google usa informações de apps que usam seus serviços</a> e <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📊</span> 4. Estatísticas do Jogo (Google Analytics para Firebase)</h2>
+<p>Usamos o <strong>Google Analytics para Firebase</strong> para entender como o jogo é jogado (por exemplo, quais fases estão difíceis demais) e para medir nossas próprias campanhas de anúncio. Ele coleta:</p>
+<ul>
+<li>um identificador da instalação, criado pelo Firebase para este aparelho;</li>
+<li>informações do aparelho, como modelo, versão do Android, idioma e o país ou região estimado pelo seu endereço IP;</li>
+<li>os eventos do jogo que enviamos: fases começadas e vencidas, tempo gasto, dicas usadas, desafios e tarefas do dia, duelos jogados, itens comprados com moedas do jogo e resultados compartilhados;</li>
+<li>seu ID de publicidade, quando permitido.</li>
+</ul>
+<p>Nunca enviamos seu apelido, suas mensagens ou códigos de desafio. No Espaço Econômico Europeu, no Reino Unido, na Suíça e em outros lugares onde a lei exige, as estatísticas seguem a resposta que você der no formulário de consentimento, e nada é coletado antes dessa resposta. As estatísticas são guardadas por até 14 meses. Veja <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacidade e segurança no Firebase</a>.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">⚔️</span> 5. Duelos ao Vivo (Epic Online Services)</h2>
+<p>Os duelos ao vivo são opcionais. Quando você toca em <em>Procurar rival</em> ou <em>Desafiar um amigo</em>, o jogo entra de forma anônima no <strong>Epic Online Services</strong>, fornecido pela Epic Games, Inc. Você não precisa de conta na Epic: o serviço cria um identificador de jogador aleatório, ligado a esta instalação.</p>
+<p style="margin-top:10px;">Para achar um rival e fazer o duelo, passam pelos servidores da Epic e chegam ao seu rival: seu apelido (ou a palavra “Rival”), a roupa da sua capivara, o tabuleiro, quantas capivaras você já colocou durante o duelo, seu tempo final e as dicas que usou. A Epic trata o seu endereço IP para ligar os dois aparelhos. Em algumas redes os aparelhos se ligam diretamente, e então o outro aparelho pode ver o seu endereço IP, como em qualquer jogo on-line. Os resultados dos duelos ficam só nos dois aparelhos.</p>
+<p style="margin-top:10px;">A Epic trata esses dados para prestar o serviço, segundo a <a href="https://www.epicgames.com/site/privacypolicy" target="_blank" rel="noopener">Política de Privacidade da Epic Games</a>. Os duelos contra a <strong>Capivara Robô</strong> acontecem no seu aparelho e não enviam nada.</p>
+<p style="margin-top:10px;"><strong>Links de convite.</strong> O link que você manda para um amigo abre a nossa página em <code>sv-fun-games.github.io</code>, que só lê o código da sala para abrir o jogo. A página fica hospedada no GitHub, que pode guardar registros técnicos, como endereços IP, segundo a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Declaração de Privacidade do GitHub</a>.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔔</span> 6. Lembretes</h2>
+<p>O jogo pode mostrar lembretes, por exemplo quando o pote do spa enche, quando chega um novo presente do dia ou depois de alguns dias sem jogar. Eles são agendados pelo próprio aparelho: nenhum servidor participa e nada é enviado. É no máximo um por dia, nunca à noite. Você pode desligar em <em>Ajustes → Notificações</em> ou nos ajustes do Android. No Android 13 ou mais novo, o Android pede a sua permissão antes.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">✅</span> 7. Consentimento e Suas Escolhas</h2>
+<ul>
+<li><strong>No jogo:</strong> onde a lei exige, o jogo pede o seu consentimento na primeira vez que você o abre, pela ferramenta de consentimento do Google. A resposta vale para os anúncios e para as estatísticas. Nessas regiões, você pode revê-la a qualquer momento em <em>Ajustes → Privacidade dos anúncios</em>.</li>
+<li><strong>Lembretes e apelido:</strong> ligue ou desligue os lembretes e troque o apelido em <em>Ajustes</em>.</li>
+<li><strong>No Android:</strong> você pode redefinir ou apagar o ID de publicidade e desligar a personalização de anúncios nos ajustes do aparelho (em geral, <em>Configurações → Google → Anúncios</em> ou <em>Configurações → Privacidade → Anúncios</em>).</li>
+<li><strong>No Google:</strong> você também pode gerenciar a personalização na <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Minha Central de Anúncios</a>.</li>
+</ul>
+<div class="highlight-box"><p>Sem consentimento para a personalização, o Google ainda pode mostrar anúncios não personalizados, que usam dados limitados para exibição, medição e prevenção de fraudes.</p></div>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔐</span> 8. Permissões do Android</h2>
+<ul>
+<li><strong>Internet e estado da rede:</strong> para anúncios, estatísticas e duelos ao vivo. As fases funcionam sem internet.</li>
+<li><strong>Vibração:</strong> para a resposta ao toque durante o jogo.</li>
+<li><strong>Notificações:</strong> para os lembretes da seção 6.</li>
+<li><strong>ID de publicidade:</strong> usado pelo AdMob e pelo Analytics, como descrito acima.</li>
+</ul>
+<p>As bibliotecas do Google também declaram permissões técnicas, como agendar tarefas, manter o aparelho acordado enquanto uma tarefa termina e ler o estado básico do telefone, como o tipo de rede. Nenhuma delas dá acesso a dados pessoais.</p>
+<div class="highlight-box green"><p><strong>✅ O jogo NÃO acessa</strong> seus contatos, fotos, arquivos, câmera, microfone nem sua localização exata.</p></div>
+            </div>
+            <div class="section">
+                <h2><span class="icon">⚖️</span> 9. Bases Legais</h2>
+<p>Tratamos dados com base no seu <strong>consentimento</strong>, para anúncios personalizados e, onde a lei exige, para as estatísticas; no <strong>legítimo interesse</strong>, para anúncios não personalizados, estatísticas fora dessas regiões, prevenção de fraudes e segurança; e para <strong>prestar o serviço que você pede</strong>, como um duelo ao vivo. Isso vale pela LGPD e, para usuários na Europa, pelo GDPR.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🤝</span> 10. Compartilhamento</h2>
+<p>Os dados só são compartilhados com: o Google, nosso fornecedor de anúncios e estatísticas; a Epic Games, para os duelos ao vivo; o seu rival, que vê seu apelido e seu progresso durante um duelo; e as pessoas a quem você escolher mandar um desafio ou resultado. Não vendemos dados pessoais. Só revelaríamos informações se exigido por lei ou por ordem de autoridade competente.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🌎</span> 11. Transferências Internacionais</h2>
+<p>O Google e a Epic podem tratar dados fora do seu país, por exemplo nos Estados Unidos, com as salvaguardas descritas em suas políticas e permitidas pela LGPD e pelo GDPR.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🗓️</span> 12. Por Quanto Tempo Guardamos</h2>
+<p>Os dados do jogo ficam no seu aparelho até você desinstalar o jogo ou limpar os dados do app. As estatísticas são guardadas por até 14 meses. Os dados tratados pelo Google e pela Epic seguem os prazos das políticas deles; a sala de um duelo é fechada quando o duelo acaba.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔒</span> 13. Segurança</h2>
+<p>Os dados do jogo ficam no armazenamento privado do app, protegidos pelo isolamento de apps do Android. A comunicação com o Google e a Epic é criptografada.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">👶</span> 14. Crianças</h2>
+<p>O Capivarium não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados pessoais de crianças. Se você é pai, mãe ou responsável e acredita que uma criança usou o jogo, escreva para <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> e ajudaremos a apagar os dados guardados pelo Google e pela Epic.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📜</span> 15. Seus Direitos</h2>
+<p>Pela LGPD, você tem direito à confirmação do tratamento, ao acesso, à correção, à anonimização, ao bloqueio ou à eliminação de dados desnecessários, à portabilidade, à informação sobre o compartilhamento, à revogação do consentimento e a reclamar à Autoridade Nacional de Proteção de Dados (ANPD). Usuários na Europa têm direitos equivalentes pelo GDPR, incluindo reclamar à autoridade de proteção de dados local.</p>
+<p style="margin-top:10px;">Como não há contas, você pode apagar os dados do jogo direto no seu aparelho. Para qualquer outro pedido, inclusive sobre dados guardados pelo Google ou pela Epic, escreva para <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> e ajudaremos.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">📄</span> 16. Termos de Uso</h2>
+<ul>
+<li>Concedemos a você uma licença pessoal e não comercial para jogar o Capivarium. O jogo, sua arte e sua música pertencem à SV Fun Games.</li>
+<li>Moedas, dicas, roupas e decorações existem só dentro do jogo. Não têm valor em dinheiro e não podem ser trocadas nem transferidas.</li>
+<li>Escolha um apelido respeitoso: nada de palavras ofensivas nem de se passar por outra pessoa. Não trapaceie nem ataque o serviço de duelos ou outros jogadores.</li>
+<li>Os duelos ao vivo dependem de serviços de terceiros e podem ficar indisponíveis às vezes. O Google e a Epic prestam serviços ao jogo, mas não são responsáveis por ele.</li>
+<li>O jogo é oferecido “no estado em que se encontra”. Estes termos seguem as leis do Brasil.</li>
+</ul>
+            </div>
+            <div class="section">
+                <h2><span class="icon">🔄</span> 17. Mudanças Nesta Política</h2>
+<p>Se esta política mudar, a nova versão será publicada neste endereço, com a data de vigência atualizada. Mudanças importantes também serão avisadas na página do jogo no Google Play.</p>
+            </div>
+            <div class="section">
+                <h2><span class="icon">✉️</span> 18. Contato</h2>
+<p>Dúvidas ou preocupações? Fale com a gente:</p>
+<p style="margin-top:8px;"><strong><a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></strong></p>
+<p style="margin-top:4px; color:var(--text-dim);">App: Capivarium (com.svfungames.capivarium)</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 SV Fun Games &nbsp;·&nbsp; <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById('lang-' + lang).classList.add('active');
+
+            const idx = lang === 'en' ? 0 : 1;
+            document.querySelectorAll('.lang-btn')[idx].classList.add('active');
+
+            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+        }
+    </script>
+</body>
+</html>
