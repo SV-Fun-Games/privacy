@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bramforge – Privacy Policy &amp; Terms / Política de Privacidade e Termos</title>
+    <meta name="description" content="Privacy Policy and Terms of Use of Bramforge, by SV Fun Games.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #0b1424;
+            --card: #13213a;
+            --card-alt: #1b2d4d;
+            --accent: #59b8ff;
+            --accent-light: #a9dcff;
+            --honey: #ffd166;
+            --comb: #ff8cc6;
+            --green: #34d399;
+            --text: #f2ead9;
+            --text-dim: #a89b86;
+            --border: #27406a;
+            --radius: 16px;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* Animated gradient background */
+        .bg-glow {
+            position: fixed;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(ellipse at 30% 20%, rgba(89,184,255,0.10) 0%, transparent 50%),
+                        radial-gradient(ellipse at 70% 80%, rgba(255,140,198,0.07) 0%, transparent 50%),
+                        radial-gradient(ellipse at 50% 50%, rgba(52,211,153,0.04) 0%, transparent 50%);
+            animation: drift 20s ease-in-out infinite alternate;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(-3%, 3%) rotate(3deg); }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 24px 20px 60px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 48px 0 28px;
+        }
+
+        .app-icon {
+            width: 96px;
+            height: 96px;
+            border-radius: 22px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #7ec8ff, #ff8cc6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            box-shadow: 0 8px 32px rgba(89,184,255,0.3);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--honey), var(--comb));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        header p.subtitle {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            margin-top: 8px;
+        }
+
+        /* Language toggle */
+        .lang-toggle {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 24px 0 32px;
+        }
+
+        .lang-btn {
+            padding: 9px 20px;
+            border: 2px solid var(--border);
+            border-radius: 50px;
+            background: var(--card);
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .lang-btn:hover {
+            border-color: var(--accent);
+            color: var(--text);
+        }
+
+        .lang-btn.active {
+            background: linear-gradient(135deg, var(--accent), var(--honey));
+            border-color: transparent;
+            color: #1a1206;
+            box-shadow: 0 4px 16px rgba(89,184,255,0.35);
+        }
+
+        /* Sections */
+        .content { display: none; }
+        .content.active { display: block; }
+
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 28px 28px 24px;
+            margin-bottom: 20px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+        }
+
+        .section h2 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .icon {
+            font-size: 1.3rem;
+        }
+
+        .section p, .section li {
+            color: var(--text);
+            font-size: 0.93rem;
+            line-height: 1.75;
+        }
+
+        .section h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent-light);
+            margin: 14px 0 6px;
+        }
+
+        .section ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+
+        .section li {
+            margin-bottom: 6px;
+        }
+
+        .section code {
+            background: var(--card-alt);
+            border-radius: 6px;
+            padding: 1px 6px;
+            font-size: 0.85rem;
+        }
+
+        .highlight-box {
+            background: var(--card-alt);
+            border-left: 4px solid var(--accent);
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin: 14px 0;
+        }
+
+        .highlight-box.green {
+            border-left-color: var(--green);
+        }
+
+        .highlight-box p {
+            margin: 0;
+        }
+
+        .highlight-box strong {
+            color: var(--accent-light);
+        }
+
+        .highlight-box.green strong {
+            color: var(--green);
+        }
+
+        a {
+            color: var(--accent-light);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: var(--honey);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 32px 0 16px;
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+            margin-top: 12px;
+        }
+
+        footer a {
+            color: var(--accent-light);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container { padding: 16px 14px 40px; }
+            .section { padding: 20px 18px 18px; }
+            header h1 { font-size: 1.45rem; }
+            header { padding: 32px 0 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-glow"></div>
+    <div class="container">
+
+        <header>
+            <img class="app-icon" src="data:image/webp;base64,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" alt="" style="width:96px;height:96px;border-radius:22px;font-size:0;">
+            <h1>Bramforge</h1>
+            <p class="subtitle">Privacy Policy and Terms of Use / Política de Privacidade e Termos de Uso</p>
+        </header>
+
+        <div class="lang-toggle">
+            <button class="lang-btn active" onclick="switchLang('en')">🇺🇸 English</button>
+            <button class="lang-btn" onclick="switchLang('pt')">🇧🇷 Português</button>
+        </div>
+
+        <!-- ================= ENGLISH ================= -->
+        <div id="lang-en" class="content active">
+            <div class="section">
+                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Effective: December 25, 2026</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📝</span> In Short</h2>
+<ul>
+<li>The game has no sign-up, login or account. We never ask for your name, email or phone number.</li>
+<li>We run no servers of our own: your progress stays on your device and, if you use Android backup, in your own Google account.</li>
+<li>The game shows ads from <strong>Google AdMob</strong>. It has no in-app purchases and no other data service.</li>
+<li>You control ad personalization (where the law requires it) and reminders, in the game and in your Android settings.</li>
+</ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">👋</span> 1. Who We Are</h2>
+<p><strong>Bramforge</strong> (package <code>com.svfungames.bramforge</code>) is developed and published by <strong>SV Fun Games</strong> (“we”). We are responsible for the game and for decisions about the data it processes, under Brazil’s General Data Protection Law (Law No. 13,709/2018, “LGPD”) and, for users in Europe, the General Data Protection Regulation (“GDPR”).</p>
+<p style="margin-top:10px;">This policy covers the Android app. Contact: <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📱</span> 2. Data That Stays With You</h2>
+<p>To work, the game stores in the app’s private storage on your device:</p>
+<ul>
+<li>your progress: hero, level, stages, forged gear, materials, quests, medals and titles;</li>
+<li>your preferences: music, sounds, vibration, language and reminders.</li>
+</ul>
+<p>This data is not sent to us. If Android backup is turned on, Android itself keeps a copy of your progress in <strong>your</strong> Google account, so you can continue on a new phone. We cannot see that copy. You can turn backup off in your Android settings.</p>
+<p style="margin-top:10px;">The game data on your device is deleted when you uninstall the game or clear the app’s data in Android settings.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📺</span> 3. Advertising (Google AdMob)</h2>
+<p>Bramforge is free and supported by ads: rewarded videos that you choose to watch (for example, to double a prize) and, now and then, a full-screen ad after a victory. There are no banners. Ads are provided by <strong>Google AdMob</strong> (Google LLC and, in the European Economic Area and the UK, Google Ireland Limited).</p>
+<p style="margin-top:10px;">Google’s ads SDK, which runs inside the game, may automatically collect:</p>
+<ul>
+<li>your device’s advertising ID and app set ID;</li>
+<li>your IP address, from which an approximate location may be estimated (city or region, never your exact location);</li>
+<li>device and system information, such as model, Android version, language and connection type;</li>
+<li>interactions with ads, such as impressions, taps and videos watched;</li>
+<li>diagnostic and performance data about the SDK itself.</li>
+</ul>
+<p>This data is used to serve and measure ads, limit how often the same ad repeats, prevent fraud and, only with your consent where the law requires it, show personalized ads. Google processes it under its own policies: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔔</span> 4. Reminders</h2>
+<p>The game can show reminders, such as when the chest in the forge is full, when a new daily gift arrives or after a few days away. They are scheduled by your own device: no server is involved and nothing is sent. There is at most one a day, between 9 a.m. and 9 p.m. You can turn them off in <em>Settings → Reminders</em> or in your Android settings. On Android 13 and later, Android asks for your permission first.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">⭐</span> 5. Rating Card</h2>
+<p>After some victories the game may ask Google Play to show its rating card. The card belongs to Google Play: your rating goes to Google under its policies, and the game does not learn whether you rated or what you wrote.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">✅</span> 6. Consent and Your Choices</h2>
+<ul>
+<li><strong>In the game:</strong> where the law requires it, the game asks for your consent the first time you open it, through Google’s consent tool. In those regions you can review your answer at any time in <em>Settings → Ad privacy</em>.</li>
+<li><strong>Reminders:</strong> turn them on or off in <em>Settings</em>.</li>
+<li><strong>On Android:</strong> you can reset or delete your advertising ID and turn off ad personalization in your device settings (usually <em>Settings → Google → Ads</em> or <em>Settings → Privacy → Ads</em>).</li>
+<li><strong>With Google:</strong> you can also manage personalization in <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">My Ad Center</a>.</li>
+</ul>
+<div class="highlight-box"><p>Without consent to personalization, Google may still show non-personalized ads, which use limited data for delivery, measurement and fraud prevention.</p></div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔐</span> 7. Android Permissions</h2>
+<ul>
+<li><strong>Internet and network state:</strong> for ads. The campaign works offline.</li>
+<li><strong>Vibration:</strong> for touch feedback during play.</li>
+<li><strong>Notifications:</strong> for the reminders in section 4.</li>
+<li><strong>Advertising ID:</strong> used by AdMob, as described above.</li>
+</ul>
+<p>Google’s libraries also declare technical permissions, such as scheduling tasks, keeping the device awake while a task finishes and reading basic phone state like the network type. None of them gives access to personal data.</p>
+<div class="highlight-box green"><p><strong>✅ The game does NOT access</strong> your contacts, photos, files, camera, microphone or precise location.</p></div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">⚖️</span> 8. Legal Bases</h2>
+<p>We process data based on your <strong>consent</strong>, for personalized ads where the law requires it; and on <strong>legitimate interest</strong>, for non-personalized ads, ad measurement, fraud prevention and security. This applies under the LGPD and, for users in Europe, under the GDPR.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🤝</span> 9. Sharing</h2>
+<p>Data is shared only with Google, as our ad provider. We do not sell personal data. We would only disclose information if required by law or by an order of a competent authority.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🌎</span> 10. International Transfers</h2>
+<p>Google may process data outside your country, for example in the United States, with the safeguards described in its policies and permitted by the LGPD and the GDPR.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🗓️</span> 11. How Long We Keep Data</h2>
+<p>Game data stays on your device until you uninstall the game or clear the app’s data. The Android backup follows the rules of your Google account. Data processed by Google for ads follows the retention periods in its policies.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔒</span> 12. Security</h2>
+<p>Game data lives in the app’s private storage, protected by Android’s app sandbox. Communication with Google is encrypted.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">👶</span> 13. Children</h2>
+<p>Bramforge is not directed to children under 13. We do not knowingly collect personal data from children. If you are a parent or guardian and believe a child has used the game, write to <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> and we will help you delete the data held by Google.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📜</span> 14. Your Rights</h2>
+<p>Under the LGPD you have the right to confirm that processing takes place, to access, correct, anonymize, block or delete unnecessary data, to portability, to information about sharing, to withdraw consent and to complain to Brazil’s data protection authority (ANPD). Users in Europe have equivalent rights under the GDPR, including the right to complain to their local data protection authority.</p>
+<p style="margin-top:10px;">Because there are no accounts, you can delete game data directly on your device. For anything else, including data held by Google, write to <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> and we will help.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📄</span> 15. Terms of Use</h2>
+<ul>
+<li>We grant you a personal, non-commercial license to play Bramforge. The game, its characters, its art and its music belong to SV Fun Games. Third-party components keep their own licenses, listed in <em>Settings → Credits</em>.</li>
+<li>Gold, ore, gear, medals and titles exist only inside the game. They have no money value and cannot be sold, exchanged or transferred.</li>
+<li>The game sells nothing and has no random prizes for money.</li>
+<li>Rewarded videos depend on ads being available, so sometimes there may be none to watch.</li>
+<li>The game is provided “as is”. These terms are governed by the laws of Brazil.</li>
+</ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔄</span> 16. Changes to This Policy</h2>
+<p>If this policy changes, the new version will be published at this address with an updated effective date. Important changes will also be announced on the game’s Google Play page.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">✉️</span> 17. Contact</h2>
+<p>Questions or concerns? Reach us at:</p>
+<p style="margin-top:8px;"><strong><a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></strong></p>
+<p style="margin-top:4px; color:var(--text-dim);">App: Bramforge (com.svfungames.bramforge)</p>
+            </div>
+        </div>
+
+        <!-- ================= PORTUGUES ================= -->
+        <div id="lang-pt" class="content">
+            <div class="section">
+                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Vigência: 25 de dezembro de 2026</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📝</span> Resumo</h2>
+<ul>
+<li>O jogo não tem cadastro, login nem conta. Nunca pedimos seu nome, e-mail ou telefone.</li>
+<li>Não temos servidores próprios: seu progresso fica no seu aparelho e, se você usa o backup do Android, na sua própria conta Google.</li>
+<li>O jogo mostra anúncios do <strong>Google AdMob</strong>. Não tem compras nem outro serviço que receba dados.</li>
+<li>Você controla a personalização dos anúncios (onde a lei exige) e os lembretes, no jogo e nos ajustes do Android.</li>
+</ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">👋</span> 1. Quem Somos</h2>
+<p><strong>Bramforge</strong> (pacote <code>com.svfungames.bramforge</code>) é um jogo desenvolvido e publicado pela <strong>SV Fun Games</strong> (“nós”). Somos responsáveis pelo jogo e pelas decisões sobre os dados que ele trata, segundo a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, “LGPD”) e, para usuários na Europa, o Regulamento Geral sobre a Proteção de Dados (“GDPR”).</p>
+<p style="margin-top:10px;">Esta política vale para o aplicativo Android. Contato: <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📱</span> 2. Dados Que Ficam com Você</h2>
+<p>Para funcionar, o jogo guarda no armazenamento privado do app, no seu aparelho:</p>
+<ul>
+<li>seu progresso: herói, nível, fases, equipamento forjado, materiais, tarefas, medalhas e títulos;</li>
+<li>suas preferências: música, sons, vibração, idioma e lembretes.</li>
+</ul>
+<p>Esses dados não são enviados para nós. Se o backup do Android estiver ligado, o próprio Android guarda uma cópia do seu progresso na <strong>sua</strong> conta Google, para você continuar em um celular novo. Nós não temos acesso a essa cópia. Você pode desligar o backup nos ajustes do Android.</p>
+<p style="margin-top:10px;">Os dados do jogo no aparelho são apagados quando você desinstala o jogo ou limpa os dados do app nos ajustes do Android.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📺</span> 3. Anúncios (Google AdMob)</h2>
+<p>Bramforge é gratuito e mantido por anúncios: vídeos premiados que você escolhe assistir (por exemplo, para dobrar um prêmio) e, de vez em quando, um anúncio de tela cheia depois de uma vitória. Não há banners. Os anúncios são fornecidos pelo <strong>Google AdMob</strong> (Google LLC e, no Espaço Econômico Europeu e no Reino Unido, Google Ireland Limited).</p>
+<p style="margin-top:10px;">O SDK de anúncios do Google, que roda dentro do jogo, pode coletar automaticamente:</p>
+<ul>
+<li>o ID de publicidade e o ID do conjunto de apps do seu aparelho;</li>
+<li>seu endereço IP, do qual pode ser estimada uma localização aproximada (cidade ou região, nunca sua localização exata);</li>
+<li>informações do aparelho e do sistema, como modelo, versão do Android, idioma e tipo de conexão;</li>
+<li>interações com os anúncios, como exibições, toques e vídeos assistidos;</li>
+<li>dados de diagnóstico e desempenho do próprio SDK.</li>
+</ul>
+<p>Esses dados servem para exibir e medir anúncios, limitar a repetição do mesmo anúncio, prevenir fraudes e, só com o seu consentimento onde a lei exige, mostrar anúncios personalizados. O Google os trata segundo as próprias políticas: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Como o Google usa informações de apps que usam seus serviços</a> e <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔔</span> 4. Lembretes</h2>
+<p>O jogo pode mostrar lembretes, por exemplo quando o baú da forja enche, quando chega um novo presente do dia ou depois de alguns dias sem jogar. Eles são agendados pelo próprio aparelho: nenhum servidor participa e nada é enviado. É no máximo um por dia, entre 9h e 21h. Você pode desligar em <em>Ajustes → Lembretes</em> ou nos ajustes do Android. No Android 13 ou mais novo, o Android pede a sua permissão antes.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">⭐</span> 5. Cartão de Avaliação</h2>
+<p>Depois de algumas vitórias, o jogo pode pedir à Google Play que mostre o cartão de avaliação. O cartão é da Google Play: a sua nota vai para o Google, segundo as políticas dele, e o jogo não fica sabendo se você avaliou nem o que escreveu.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">✅</span> 6. Consentimento e Suas Escolhas</h2>
+<ul>
+<li><strong>No jogo:</strong> onde a lei exige, o jogo pede o seu consentimento na primeira vez que você o abre, pela ferramenta de consentimento do Google. Nessas regiões, você pode rever a resposta a qualquer momento em <em>Ajustes → Privacidade dos anúncios</em>.</li>
+<li><strong>Lembretes:</strong> ligue ou desligue em <em>Ajustes</em>.</li>
+<li><strong>No Android:</strong> você pode redefinir ou apagar o ID de publicidade e desligar a personalização de anúncios nos ajustes do aparelho (em geral, <em>Configurações → Google → Anúncios</em> ou <em>Configurações → Privacidade → Anúncios</em>).</li>
+<li><strong>No Google:</strong> você também pode gerenciar a personalização na <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Minha Central de Anúncios</a>.</li>
+</ul>
+<div class="highlight-box"><p>Sem consentimento para a personalização, o Google ainda pode mostrar anúncios não personalizados, que usam dados limitados para exibição, medição e prevenção de fraudes.</p></div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔐</span> 7. Permissões do Android</h2>
+<ul>
+<li><strong>Internet e estado da rede:</strong> para os anúncios. A campanha funciona sem internet.</li>
+<li><strong>Vibração:</strong> para a resposta ao toque durante o jogo.</li>
+<li><strong>Notificações:</strong> para os lembretes da seção 4.</li>
+<li><strong>ID de publicidade:</strong> usado pelo AdMob, como descrito acima.</li>
+</ul>
+<p>As bibliotecas do Google também declaram permissões técnicas, como agendar tarefas, manter o aparelho acordado enquanto uma tarefa termina e ler o estado básico do telefone, como o tipo de rede. Nenhuma delas dá acesso a dados pessoais.</p>
+<div class="highlight-box green"><p><strong>✅ O jogo NÃO acessa</strong> seus contatos, fotos, arquivos, câmera, microfone nem sua localização exata.</p></div>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">⚖️</span> 8. Bases Legais</h2>
+<p>Tratamos dados com base no seu <strong>consentimento</strong>, para anúncios personalizados onde a lei exige; e no <strong>legítimo interesse</strong>, para anúncios não personalizados, medição de anúncios, prevenção de fraudes e segurança. Isso vale pela LGPD e, para usuários na Europa, pelo GDPR.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🤝</span> 9. Compartilhamento</h2>
+<p>Os dados só são compartilhados com o Google, nosso fornecedor de anúncios. Não vendemos dados pessoais. Só revelaríamos informações se exigido por lei ou por ordem de autoridade competente.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🌎</span> 10. Transferências Internacionais</h2>
+<p>O Google pode tratar dados fora do seu país, por exemplo nos Estados Unidos, com as salvaguardas descritas em suas políticas e permitidas pela LGPD e pelo GDPR.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🗓️</span> 11. Por Quanto Tempo Guardamos</h2>
+<p>Os dados do jogo ficam no seu aparelho até você desinstalar o jogo ou limpar os dados do app. O backup do Android segue as regras da sua conta Google. Os dados tratados pelo Google para os anúncios seguem os prazos das políticas dele.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔒</span> 12. Segurança</h2>
+<p>Os dados do jogo ficam no armazenamento privado do app, protegidos pelo isolamento de apps do Android. A comunicação com o Google é criptografada.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">👶</span> 13. Crianças</h2>
+<p>Bramforge não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados pessoais de crianças. Se você é pai, mãe ou responsável e acredita que uma criança usou o jogo, escreva para <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> e ajudaremos a apagar os dados guardados pelo Google.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📜</span> 14. Seus Direitos</h2>
+<p>Pela LGPD, você tem direito à confirmação do tratamento, ao acesso, à correção, à anonimização, ao bloqueio ou à eliminação de dados desnecessários, à portabilidade, à informação sobre o compartilhamento, à revogação do consentimento e a reclamar à Autoridade Nacional de Proteção de Dados (ANPD). Usuários na Europa têm direitos equivalentes pelo GDPR, incluindo reclamar à autoridade de proteção de dados local.</p>
+<p style="margin-top:10px;">Como não há contas, você pode apagar os dados do jogo direto no seu aparelho. Para qualquer outro pedido, inclusive sobre dados guardados pelo Google, escreva para <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> e ajudaremos.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">📄</span> 15. Termos de Uso</h2>
+<ul>
+<li>Concedemos a você uma licença pessoal e não comercial para jogar Bramforge. O jogo, seus personagens, sua arte e sua música pertencem à SV Fun Games. Os componentes de terceiros mantêm as próprias licenças, listadas em <em>Ajustes → Créditos</em>.</li>
+<li>Ouro, minério, equipamento, medalhas e títulos existem só dentro do jogo. Não têm valor em dinheiro e não podem ser vendidos, trocados nem transferidos.</li>
+<li>O jogo não vende nada e não tem prêmio aleatório por dinheiro.</li>
+<li>Os vídeos premiados dependem de haver anúncio disponível; às vezes pode não haver nenhum para assistir.</li>
+<li>O jogo é oferecido “no estado em que se encontra”. Estes termos seguem as leis do Brasil.</li>
+</ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">🔄</span> 16. Mudanças Nesta Política</h2>
+<p>Se esta política mudar, a nova versão será publicada neste endereço, com a data de vigência atualizada. Mudanças importantes também serão avisadas na página do jogo no Google Play.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">✉️</span> 17. Contato</h2>
+<p>Dúvidas ou preocupações? Fale com a gente:</p>
+<p style="margin-top:8px;"><strong><a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></strong></p>
+<p style="margin-top:4px; color:var(--text-dim);">App: Bramforge (com.svfungames.bramforge)</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 SV Fun Games &nbsp;·&nbsp; <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></p>
+        </footer>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById('lang-' + lang).classList.add('active');
+
+            const idx = lang === 'en' ? 0 : 1;
+            document.querySelectorAll('.lang-btn')[idx].classList.add('active');
+
+            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+        }
+    </script>
+</body>
+</html>
