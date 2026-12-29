@@ -261,7 +261,7 @@
         <!-- ================= ENGLISH ================= -->
         <div id="lang-en" class="content active">
             <div class="section">
-                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Effective: December 25, 2026</p>
+                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Effective: December 29, 2026</p>
             </div>
 
             <div class="section">
@@ -269,8 +269,8 @@
 <ul>
 <li>The game has no sign-up, login or account. We never ask for your name, email or phone number.</li>
 <li>We run no servers of our own: your progress stays on your device and, if you use Android backup, in your own Google account.</li>
-<li>The game shows ads from <strong>Google AdMob</strong>. It has no in-app purchases and no other data service.</li>
-<li>You control ad personalization (where the law requires it) and reminders, in the game and in your Android settings.</li>
+<li>The game shows ads from <strong>Google AdMob</strong> and measures how it is played with <strong>Google Analytics for Firebase</strong>. It has no in-app purchases.</li>
+<li>You control ad personalization and statistics (where the law requires it) and reminders, in the game and in your Android settings.</li>
 </ul>
             </div>
 
@@ -287,7 +287,7 @@
 <li>your progress: hero, level, stages, forged gear, materials, quests, medals and titles;</li>
 <li>your preferences: music, sounds, vibration, language and reminders.</li>
 </ul>
-<p>This data is not sent to us. If Android backup is turned on, Android itself keeps a copy of your progress in <strong>your</strong> Google account, so you can continue on a new phone. We cannot see that copy. You can turn backup off in your Android settings.</p>
+<p>Your saved game is not sent to us (the statistics in section 4 are a separate, limited set of events). If Android backup is turned on, Android itself keeps a copy of your progress in <strong>your</strong> Google account, so you can continue on a new phone. We cannot see that copy. You can turn backup off in your Android settings.</p>
 <p style="margin-top:10px;">The game data on your device is deleted when you uninstall the game or clear the app’s data in Android settings.</p>
             </div>
 
@@ -306,17 +306,30 @@
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔔</span> 4. Reminders</h2>
-<p>The game can show reminders, such as when the chest in the forge is full, when a new daily gift arrives or after a few days away. They are scheduled by your own device: no server is involved and nothing is sent. There is at most one a day, between 9 a.m. and 9 p.m. You can turn them off in <em>Settings → Reminders</em> or in your Android settings. On Android 13 and later, Android asks for your permission first.</p>
+                <h2><span class="icon">📊</span> 4. Game Statistics (Google Analytics for Firebase)</h2>
+<p>We use <strong>Google Analytics for Firebase</strong> to understand how the game is played (for example, which stages are too hard or whether gold is piling up) and to measure our own ad campaigns. It collects:</p>
+<ul>
+<li>an app instance identifier, created by Firebase for this installation;</li>
+<li>device information, such as model, Android version, language and the country or region estimated from your IP address;</li>
+<li>how long and how often the game is opened;</li>
+<li>the game events we send: fights started, won, lost and abandoned, with the stage, the hero and the time taken; hero level, highest stage and gold; where gold comes from and what it is spent on; and ads watched;</li>
+<li>your advertising ID, when allowed.</li>
+</ul>
+<p>We never send your name, email or anything you type. In the European Economic Area, the UK, Switzerland and other places where the law requires it, statistics follow the answer you give in the consent form: nothing is collected before that answer, and nothing is collected if you refuse. Statistics tied to an installation are kept for up to 14 months. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">⭐</span> 5. Rating Card</h2>
+                <h2><span class="icon">🔔</span> 5. Reminders</h2>
+<p>The game can show reminders, such as when the chest in the forge is full, when a new daily gift arrives or after a few days away. They are scheduled by your own device: no server is involved and nothing is sent. They only appear between 8 a.m. and 9 p.m. You can turn them off in <em>Settings → Reminders</em> or in your Android settings. On Android 13 and later, Android asks for your permission first.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">⭐</span> 6. Rating Card</h2>
 <p>After some victories the game may ask Google Play to show its rating card. The card belongs to Google Play: your rating goes to Google under its policies, and the game does not learn whether you rated or what you wrote.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">✅</span> 6. Consent and Your Choices</h2>
+                <h2><span class="icon">✅</span> 7. Consent and Your Choices</h2>
 <ul>
 <li><strong>In the game:</strong> where the law requires it, the game asks for your consent the first time you open it, through Google’s consent tool. In those regions you can review your answer at any time in <em>Settings → Ad privacy</em>.</li>
 <li><strong>Reminders:</strong> turn them on or off in <em>Settings</em>.</li>
@@ -327,55 +340,55 @@
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔐</span> 7. Android Permissions</h2>
+                <h2><span class="icon">🔐</span> 8. Android Permissions</h2>
 <ul>
-<li><strong>Internet and network state:</strong> for ads. The campaign works offline.</li>
+<li><strong>Internet and network state:</strong> for ads and statistics. The campaign works offline.</li>
 <li><strong>Vibration:</strong> for touch feedback during play.</li>
-<li><strong>Notifications:</strong> for the reminders in section 4.</li>
-<li><strong>Advertising ID:</strong> used by AdMob, as described above.</li>
+<li><strong>Notifications:</strong> for the reminders in section 5.</li>
+<li><strong>Advertising ID:</strong> used by AdMob and Analytics, as described above.</li>
 </ul>
 <p>Google’s libraries also declare technical permissions, such as scheduling tasks, keeping the device awake while a task finishes and reading basic phone state like the network type. None of them gives access to personal data.</p>
 <div class="highlight-box green"><p><strong>✅ The game does NOT access</strong> your contacts, photos, files, camera, microphone or precise location.</p></div>
             </div>
 
             <div class="section">
-                <h2><span class="icon">⚖️</span> 8. Legal Bases</h2>
-<p>We process data based on your <strong>consent</strong>, for personalized ads where the law requires it; and on <strong>legitimate interest</strong>, for non-personalized ads, ad measurement, fraud prevention and security. This applies under the LGPD and, for users in Europe, under the GDPR.</p>
+                <h2><span class="icon">⚖️</span> 9. Legal Bases</h2>
+<p>We process data based on your <strong>consent</strong>, for personalized ads and statistics where the law requires it; and on <strong>legitimate interest</strong>, for statistics where consent is not required, non-personalized ads, ad measurement, fraud prevention and security. This applies under the LGPD and, for users in Europe, under the GDPR.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🤝</span> 9. Sharing</h2>
-<p>Data is shared only with Google, as our ad provider. We do not sell personal data. We would only disclose information if required by law or by an order of a competent authority.</p>
+                <h2><span class="icon">🤝</span> 10. Sharing</h2>
+<p>Data is shared only with Google, which provides our ads and statistics. We do not sell personal data. We would only disclose information if required by law or by an order of a competent authority.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🌎</span> 10. International Transfers</h2>
+                <h2><span class="icon">🌎</span> 11. International Transfers</h2>
 <p>Google may process data outside your country, for example in the United States, with the safeguards described in its policies and permitted by the LGPD and the GDPR.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🗓️</span> 11. How Long We Keep Data</h2>
-<p>Game data stays on your device until you uninstall the game or clear the app’s data. The Android backup follows the rules of your Google account. Data processed by Google for ads follows the retention periods in its policies.</p>
+                <h2><span class="icon">🗓️</span> 12. How Long We Keep Data</h2>
+<p>Game data stays on your device until you uninstall the game or clear the app’s data. The Android backup follows the rules of your Google account. Statistics follow the period in section 4. Data processed by Google for ads follows the retention periods in its policies.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔒</span> 12. Security</h2>
+                <h2><span class="icon">🔒</span> 13. Security</h2>
 <p>Game data lives in the app’s private storage, protected by Android’s app sandbox. Communication with Google is encrypted.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">👶</span> 13. Children</h2>
+                <h2><span class="icon">👶</span> 14. Children</h2>
 <p>Bramforge is not directed to children under 13. We do not knowingly collect personal data from children. If you are a parent or guardian and believe a child has used the game, write to <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> and we will help you delete the data held by Google.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">📜</span> 14. Your Rights</h2>
+                <h2><span class="icon">📜</span> 15. Your Rights</h2>
 <p>Under the LGPD you have the right to confirm that processing takes place, to access, correct, anonymize, block or delete unnecessary data, to portability, to information about sharing, to withdraw consent and to complain to Brazil’s data protection authority (ANPD). Users in Europe have equivalent rights under the GDPR, including the right to complain to their local data protection authority.</p>
 <p style="margin-top:10px;">Because there are no accounts, you can delete game data directly on your device. For anything else, including data held by Google, write to <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> and we will help.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">📄</span> 15. Terms of Use</h2>
+                <h2><span class="icon">📄</span> 16. Terms of Use</h2>
 <ul>
 <li>We grant you a personal, non-commercial license to play Bramforge. The game, its characters, its art and its music belong to SV Fun Games. Third-party components keep their own licenses, listed in <em>Settings → Credits</em>.</li>
 <li>Gold, ore, gear, medals and titles exist only inside the game. They have no money value and cannot be sold, exchanged or transferred.</li>
@@ -386,12 +399,12 @@
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔄</span> 16. Changes to This Policy</h2>
+                <h2><span class="icon">🔄</span> 17. Changes to This Policy</h2>
 <p>If this policy changes, the new version will be published at this address with an updated effective date. Important changes will also be announced on the game’s Google Play page.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">✉️</span> 17. Contact</h2>
+                <h2><span class="icon">✉️</span> 18. Contact</h2>
 <p>Questions or concerns? Reach us at:</p>
 <p style="margin-top:8px;"><strong><a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></strong></p>
 <p style="margin-top:4px; color:var(--text-dim);">App: Bramforge (com.svfungames.bramforge)</p>
@@ -401,7 +414,7 @@
         <!-- ================= PORTUGUES ================= -->
         <div id="lang-pt" class="content">
             <div class="section">
-                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Vigência: 25 de dezembro de 2026</p>
+                <p style="text-align:center; color:var(--text-dim); font-size:0.9rem;">Vigência: 29 de dezembro de 2026</p>
             </div>
 
             <div class="section">
@@ -409,8 +422,8 @@
 <ul>
 <li>O jogo não tem cadastro, login nem conta. Nunca pedimos seu nome, e-mail ou telefone.</li>
 <li>Não temos servidores próprios: seu progresso fica no seu aparelho e, se você usa o backup do Android, na sua própria conta Google.</li>
-<li>O jogo mostra anúncios do <strong>Google AdMob</strong>. Não tem compras nem outro serviço que receba dados.</li>
-<li>Você controla a personalização dos anúncios (onde a lei exige) e os lembretes, no jogo e nos ajustes do Android.</li>
+<li>O jogo mostra anúncios do <strong>Google AdMob</strong> e mede como é jogado com o <strong>Google Analytics para Firebase</strong>. Não tem compras no app.</li>
+<li>Você controla a personalização dos anúncios e as estatísticas (onde a lei exige) e os lembretes, no jogo e nos ajustes do Android.</li>
 </ul>
             </div>
 
@@ -427,7 +440,7 @@
 <li>seu progresso: herói, nível, fases, equipamento forjado, materiais, tarefas, medalhas e títulos;</li>
 <li>suas preferências: música, sons, vibração, idioma e lembretes.</li>
 </ul>
-<p>Esses dados não são enviados para nós. Se o backup do Android estiver ligado, o próprio Android guarda uma cópia do seu progresso na <strong>sua</strong> conta Google, para você continuar em um celular novo. Nós não temos acesso a essa cópia. Você pode desligar o backup nos ajustes do Android.</p>
+<p>Seu jogo salvo não é enviado para nós (as estatísticas da seção 4 são um conjunto separado e limitado de eventos). Se o backup do Android estiver ligado, o próprio Android guarda uma cópia do seu progresso na <strong>sua</strong> conta Google, para você continuar em um celular novo. Nós não temos acesso a essa cópia. Você pode desligar o backup nos ajustes do Android.</p>
 <p style="margin-top:10px;">Os dados do jogo no aparelho são apagados quando você desinstala o jogo ou limpa os dados do app nos ajustes do Android.</p>
             </div>
 
@@ -446,17 +459,30 @@
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔔</span> 4. Lembretes</h2>
-<p>O jogo pode mostrar lembretes, por exemplo quando o baú da forja enche, quando chega um novo presente do dia ou depois de alguns dias sem jogar. Eles são agendados pelo próprio aparelho: nenhum servidor participa e nada é enviado. É no máximo um por dia, entre 9h e 21h. Você pode desligar em <em>Ajustes → Lembretes</em> ou nos ajustes do Android. No Android 13 ou mais novo, o Android pede a sua permissão antes.</p>
+                <h2><span class="icon">📊</span> 4. Estatísticas do Jogo (Google Analytics para Firebase)</h2>
+<p>Usamos o <strong>Google Analytics para Firebase</strong> para entender como o jogo é jogado (por exemplo, quais fases estão difíceis demais ou se o ouro está sobrando) e para medir nossas próprias campanhas de anúncio. Ele coleta:</p>
+<ul>
+<li>um identificador da instalação, criado pelo Firebase para este aparelho;</li>
+<li>informações do aparelho, como modelo, versão do Android, idioma e o país ou região estimado pelo seu endereço IP;</li>
+<li>por quanto tempo e com que frequência o jogo é aberto;</li>
+<li>os eventos do jogo que enviamos: lutas começadas, vencidas, perdidas e abandonadas, com a fase, o herói e o tempo gasto; nível do herói, fase mais alta e ouro; de onde vem e em que é gasto o ouro; e anúncios vistos;</li>
+<li>seu ID de publicidade, quando permitido.</li>
+</ul>
+<p>Nunca enviamos seu nome, seu e-mail nem nada que você digite. No Espaço Econômico Europeu, no Reino Unido, na Suíça e em outros lugares onde a lei exige, as estatísticas seguem a resposta que você der no formulário de consentimento: nada é coletado antes dessa resposta, e nada é coletado se você recusar. As estatísticas ligadas a uma instalação são guardadas por até 14 meses. Veja <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacidade e segurança no Firebase</a>.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">⭐</span> 5. Cartão de Avaliação</h2>
+                <h2><span class="icon">🔔</span> 5. Lembretes</h2>
+<p>O jogo pode mostrar lembretes, por exemplo quando o baú da forja enche, quando chega um novo presente do dia ou depois de alguns dias sem jogar. Eles são agendados pelo próprio aparelho: nenhum servidor participa e nada é enviado. Eles só aparecem entre 8h e 21h. Você pode desligar em <em>Ajustes → Lembretes</em> ou nos ajustes do Android. No Android 13 ou mais novo, o Android pede a sua permissão antes.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="icon">⭐</span> 6. Cartão de Avaliação</h2>
 <p>Depois de algumas vitórias, o jogo pode pedir à Google Play que mostre o cartão de avaliação. O cartão é da Google Play: a sua nota vai para o Google, segundo as políticas dele, e o jogo não fica sabendo se você avaliou nem o que escreveu.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">✅</span> 6. Consentimento e Suas Escolhas</h2>
+                <h2><span class="icon">✅</span> 7. Consentimento e Suas Escolhas</h2>
 <ul>
 <li><strong>No jogo:</strong> onde a lei exige, o jogo pede o seu consentimento na primeira vez que você o abre, pela ferramenta de consentimento do Google. Nessas regiões, você pode rever a resposta a qualquer momento em <em>Ajustes → Privacidade dos anúncios</em>.</li>
 <li><strong>Lembretes:</strong> ligue ou desligue em <em>Ajustes</em>.</li>
@@ -467,55 +493,55 @@
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔐</span> 7. Permissões do Android</h2>
+                <h2><span class="icon">🔐</span> 8. Permissões do Android</h2>
 <ul>
-<li><strong>Internet e estado da rede:</strong> para os anúncios. A campanha funciona sem internet.</li>
+<li><strong>Internet e estado da rede:</strong> para os anúncios e as estatísticas. A campanha funciona sem internet.</li>
 <li><strong>Vibração:</strong> para a resposta ao toque durante o jogo.</li>
-<li><strong>Notificações:</strong> para os lembretes da seção 4.</li>
-<li><strong>ID de publicidade:</strong> usado pelo AdMob, como descrito acima.</li>
+<li><strong>Notificações:</strong> para os lembretes da seção 5.</li>
+<li><strong>ID de publicidade:</strong> usado pelo AdMob e pelo Analytics, como descrito acima.</li>
 </ul>
 <p>As bibliotecas do Google também declaram permissões técnicas, como agendar tarefas, manter o aparelho acordado enquanto uma tarefa termina e ler o estado básico do telefone, como o tipo de rede. Nenhuma delas dá acesso a dados pessoais.</p>
 <div class="highlight-box green"><p><strong>✅ O jogo NÃO acessa</strong> seus contatos, fotos, arquivos, câmera, microfone nem sua localização exata.</p></div>
             </div>
 
             <div class="section">
-                <h2><span class="icon">⚖️</span> 8. Bases Legais</h2>
-<p>Tratamos dados com base no seu <strong>consentimento</strong>, para anúncios personalizados onde a lei exige; e no <strong>legítimo interesse</strong>, para anúncios não personalizados, medição de anúncios, prevenção de fraudes e segurança. Isso vale pela LGPD e, para usuários na Europa, pelo GDPR.</p>
+                <h2><span class="icon">⚖️</span> 9. Bases Legais</h2>
+<p>Tratamos dados com base no seu <strong>consentimento</strong>, para anúncios personalizados e estatísticas onde a lei exige; e no <strong>legítimo interesse</strong>, para estatísticas onde o consentimento não é exigido, anúncios não personalizados, medição de anúncios, prevenção de fraudes e segurança. Isso vale pela LGPD e, para usuários na Europa, pelo GDPR.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🤝</span> 9. Compartilhamento</h2>
-<p>Os dados só são compartilhados com o Google, nosso fornecedor de anúncios. Não vendemos dados pessoais. Só revelaríamos informações se exigido por lei ou por ordem de autoridade competente.</p>
+                <h2><span class="icon">🤝</span> 10. Compartilhamento</h2>
+<p>Os dados só são compartilhados com o Google, que fornece nossos anúncios e estatísticas. Não vendemos dados pessoais. Só revelaríamos informações se exigido por lei ou por ordem de autoridade competente.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🌎</span> 10. Transferências Internacionais</h2>
+                <h2><span class="icon">🌎</span> 11. Transferências Internacionais</h2>
 <p>O Google pode tratar dados fora do seu país, por exemplo nos Estados Unidos, com as salvaguardas descritas em suas políticas e permitidas pela LGPD e pelo GDPR.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🗓️</span> 11. Por Quanto Tempo Guardamos</h2>
-<p>Os dados do jogo ficam no seu aparelho até você desinstalar o jogo ou limpar os dados do app. O backup do Android segue as regras da sua conta Google. Os dados tratados pelo Google para os anúncios seguem os prazos das políticas dele.</p>
+                <h2><span class="icon">🗓️</span> 12. Por Quanto Tempo Guardamos</h2>
+<p>Os dados do jogo ficam no seu aparelho até você desinstalar o jogo ou limpar os dados do app. O backup do Android segue as regras da sua conta Google. As estatísticas seguem o prazo da seção 4. Os dados tratados pelo Google para os anúncios seguem os prazos das políticas dele.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔒</span> 12. Segurança</h2>
+                <h2><span class="icon">🔒</span> 13. Segurança</h2>
 <p>Os dados do jogo ficam no armazenamento privado do app, protegidos pelo isolamento de apps do Android. A comunicação com o Google é criptografada.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">👶</span> 13. Crianças</h2>
+                <h2><span class="icon">👶</span> 14. Crianças</h2>
 <p>Bramforge não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente dados pessoais de crianças. Se você é pai, mãe ou responsável e acredita que uma criança usou o jogo, escreva para <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> e ajudaremos a apagar os dados guardados pelo Google.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">📜</span> 14. Seus Direitos</h2>
+                <h2><span class="icon">📜</span> 15. Seus Direitos</h2>
 <p>Pela LGPD, você tem direito à confirmação do tratamento, ao acesso, à correção, à anonimização, ao bloqueio ou à eliminação de dados desnecessários, à portabilidade, à informação sobre o compartilhamento, à revogação do consentimento e a reclamar à Autoridade Nacional de Proteção de Dados (ANPD). Usuários na Europa têm direitos equivalentes pelo GDPR, incluindo reclamar à autoridade de proteção de dados local.</p>
 <p style="margin-top:10px;">Como não há contas, você pode apagar os dados do jogo direto no seu aparelho. Para qualquer outro pedido, inclusive sobre dados guardados pelo Google, escreva para <a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a> e ajudaremos.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">📄</span> 15. Termos de Uso</h2>
+                <h2><span class="icon">📄</span> 16. Termos de Uso</h2>
 <ul>
 <li>Concedemos a você uma licença pessoal e não comercial para jogar Bramforge. O jogo, seus personagens, sua arte e sua música pertencem à SV Fun Games. Os componentes de terceiros mantêm as próprias licenças, listadas em <em>Ajustes → Créditos</em>.</li>
 <li>Ouro, minério, equipamento, medalhas e títulos existem só dentro do jogo. Não têm valor em dinheiro e não podem ser vendidos, trocados nem transferidos.</li>
@@ -526,12 +552,12 @@
             </div>
 
             <div class="section">
-                <h2><span class="icon">🔄</span> 16. Mudanças Nesta Política</h2>
+                <h2><span class="icon">🔄</span> 17. Mudanças Nesta Política</h2>
 <p>Se esta política mudar, a nova versão será publicada neste endereço, com a data de vigência atualizada. Mudanças importantes também serão avisadas na página do jogo no Google Play.</p>
             </div>
 
             <div class="section">
-                <h2><span class="icon">✉️</span> 17. Contato</h2>
+                <h2><span class="icon">✉️</span> 18. Contato</h2>
 <p>Dúvidas ou preocupações? Fale com a gente:</p>
 <p style="margin-top:8px;"><strong><a href="mailto:svfungames@gmail.com">svfungames@gmail.com</a></strong></p>
 <p style="margin-top:4px; color:var(--text-dim);">App: Bramforge (com.svfungames.bramforge)</p>
